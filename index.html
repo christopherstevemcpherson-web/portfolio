@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Chris McPherson — Senior Marketing Leader</title>
+<meta name="description" content="Senior marketing leader. Award-winning campaigns at The New York Times and Netflix. Webby + 5 Telly Awards. 100M+ views. 13+ years building social, creator, content, and brand programs that drive measurable growth." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,700;9..144,900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0E0E0E;
+    --paper:#FAFAF7;
+    --paper-2:#F1F0EA;
+    --rule:#1f1f1f;
+    --muted:#6b6b66;
+    --accent:#E8412B;
+    --accent-soft:#fbe7e2;
+    --serif:'Fraunces', Georgia, 'Times New Roman', serif;
+    --sans:'Inter', system-ui, -apple-system, Helvetica, Arial, sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  ::selection{background:var(--accent);color:#fff}
+
+  /* Top nav */
+  .nav{
+    position:sticky;top:0;z-index:50;
+    display:flex;justify-content:space-between;align-items:center;
+    padding:18px 32px;background:rgba(250,250,247,0.85);backdrop-filter:saturate(180%) blur(12px);
+    border-bottom:1px solid rgba(14,14,14,0.08);
+    font-family:var(--sans);font-size:13px;letter-spacing:0.02em;
+  }
+  .nav .mark{display:flex;align-items:center;gap:10px;font-weight:600}
+  .nav .mark .dot{width:8px;height:8px;background:var(--accent);border-radius:50%}
+  .nav ul{list-style:none;display:flex;gap:28px;margin:0;padding:0}
+  .nav a:hover{color:var(--accent)}
+
+  /* Hero */
+  .hero{padding:90px 32px 60px;max-width:1280px;margin:0 auto;display:grid;grid-template-columns:1.6fr 1fr;gap:64px;align-items:center}
+  .hero-text{}
+  .eyebrow{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent);margin-bottom:24px;display:flex;align-items:center;gap:10px}
+  .eyebrow::before{content:"";width:24px;height:1px;background:var(--accent);display:inline-block}
+  h1.lede{
+    font-family:var(--serif);font-weight:300;font-style:normal;
+    font-size:clamp(40px, 5.5vw, 80px);line-height:1.0;letter-spacing:-0.02em;
+    margin:0 0 24px;
+  }
+  h1.lede em{font-style:italic;color:var(--accent);font-weight:400}
+  .hero-sub{font-family:var(--serif);font-size:clamp(17px,1.5vw,21px);line-height:1.5;color:var(--ink);max-width:640px;margin:0 0 36px;font-weight:400}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:32px;font-size:13px;color:var(--muted);border-top:1px solid rgba(14,14,14,0.12);padding-top:24px}
+  .hero-meta strong{display:block;color:var(--ink);font-family:var(--serif);font-weight:500;font-size:18px;letter-spacing:-0.01em;margin-bottom:4px}
+
+  /* Headshot */
+  .portrait{position:relative;aspect-ratio:1/1;background:var(--paper-2);overflow:hidden}
+  .portrait .ph-frame{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;color:var(--muted);font-family:var(--sans);font-size:11px;letter-spacing:0.15em;text-transform:uppercase;text-align:center;padding:24px;border:1px dashed rgba(14,14,14,0.2)}
+  .portrait .ph-frame .glyph{font-family:var(--serif);font-size:80px;line-height:1;color:var(--accent);font-weight:300;font-style:italic;margin-bottom:12px}
+  .portrait img{width:100%;height:100%;object-fit:cover;display:block}
+  .portrait::after{content:"";position:absolute;bottom:-8px;right:-8px;width:80px;height:80px;background:var(--accent);z-index:-1}
+  .portrait-wrap{position:relative}
+
+  /* Marquee strip */
+  .strip{
+    border-top:1px solid rgba(14,14,14,0.08);
+    border-bottom:1px solid rgba(14,14,14,0.08);
+    padding:18px 0;background:var(--paper-2);
+    overflow:hidden;
+  }
+  .strip-inner{display:flex;gap:64px;align-items:center;white-space:nowrap;animation:scroll 40s linear infinite}
+  .strip-inner span{font-family:var(--serif);font-style:italic;font-size:20px;color:var(--ink);opacity:0.85}
+  .strip-inner .pip{width:6px;height:6px;background:var(--accent);border-radius:50%;flex-shrink:0}
+  @keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  /* Section frame */
+  section{max-width:1280px;margin:0 auto;padding:96px 32px}
+  .section-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:56px;border-bottom:1px solid var(--ink);padding-bottom:24px;gap:32px;flex-wrap:wrap}
+  .section-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(36px,5vw,64px);letter-spacing:-0.015em;margin:0;line-height:1}
+  .section-head h2 em{font-style:italic;color:var(--accent)}
+  .section-head .num{font-family:var(--sans);font-weight:600;font-size:11px;letter-spacing:0.2em;color:var(--muted);text-transform:uppercase}
+  .section-head .desc{font-family:var(--sans);font-size:14px;color:var(--muted);max-width:380px;line-height:1.5}
+
+  /* Positioning POV block */
+  .pov{
+    display:grid;grid-template-columns:1fr 1.6fr;gap:64px;align-items:start;
+  }
+  .pov h3{font-family:var(--serif);font-weight:400;font-size:36px;line-height:1.2;margin:0 0 20px;letter-spacing:-0.01em}
+  .pov p{font-family:var(--serif);font-size:20px;line-height:1.55;color:var(--ink);margin:0 0 18px}
+  .pov .pull{border-left:3px solid var(--accent);padding-left:24px;font-style:italic;font-size:24px;line-height:1.4;color:var(--ink)}
+  .pov-cards{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--ink);border:1px solid var(--ink)}
+  .pov-card{background:var(--paper);padding:28px;display:flex;flex-direction:column;gap:8px;min-height:160px}
+  .pov-card .k{font-family:var(--serif);font-size:48px;line-height:1;letter-spacing:-0.02em;font-weight:400;color:var(--accent)}
+  .pov-card .l{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted)}
+  .pov-card .d{font-family:var(--sans);font-size:14px;line-height:1.4;color:var(--ink);margin-top:auto}
+
+  /* Case study */
+  .case{padding:96px 32px;border-top:1px solid rgba(14,14,14,0.12);max-width:1280px;margin:0 auto}
+  .case-head{display:grid;grid-template-columns:120px 1fr 280px;gap:32px;align-items:end;margin-bottom:48px}
+  .case-num{font-family:var(--serif);font-style:italic;font-weight:300;font-size:80px;line-height:1;color:var(--accent)}
+  .case-title{font-family:var(--serif);font-weight:400;font-size:clamp(32px,4vw,52px);letter-spacing:-0.015em;line-height:1.05;margin:0}
+  .case-meta{font-family:var(--sans);font-size:12px;color:var(--muted);text-align:right;line-height:1.7;border-left:1px solid rgba(14,14,14,0.15);padding-left:20px}
+  .case-meta strong{color:var(--ink);font-weight:600}
+  .case-body{display:grid;grid-template-columns:1.4fr 1fr;gap:64px;margin-bottom:40px}
+  .case-body .narrative h4{font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--accent);margin:0 0 12px}
+  .case-body .narrative p{font-family:var(--serif);font-size:18px;line-height:1.6;margin:0 0 24px}
+  .case-body .narrative ul{list-style:none;padding:0;margin:0 0 24px}
+  .case-body .narrative ul li{font-family:var(--sans);font-size:15px;line-height:1.5;padding:10px 0;border-bottom:1px solid rgba(14,14,14,0.08);display:flex;gap:12px}
+  .case-body .narrative ul li::before{content:"→";color:var(--accent);font-weight:600;flex-shrink:0}
+
+  /* Case visual */
+  .case-visual{margin-top:24px;background:var(--paper-2);padding:14px;border:1px solid rgba(14,14,14,0.08)}
+  .case-visual img{width:100%;height:auto;display:block}
+  .case-visual .caption{font-family:var(--sans);font-size:11px;color:var(--muted);font-style:italic;margin-top:10px;padding:0 6px;line-height:1.4}
+
+  .case-data{background:var(--paper-2);padding:32px;border:1px solid rgba(14,14,14,0.08)}
+  .case-data h5{font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--muted);margin:0 0 24px}
+  .stat-row{margin-bottom:28px}
+  .stat-row:last-child{margin-bottom:0}
+  .stat-row .k{font-family:var(--serif);font-size:42px;line-height:1;color:var(--ink);font-weight:400;letter-spacing:-0.02em}
+  .stat-row .k em{color:var(--accent);font-style:normal}
+  .stat-row .l{font-family:var(--sans);font-size:12px;color:var(--muted);margin-top:6px;line-height:1.4}
+
+  /* Bar viz */
+  .bar-block{margin-top:24px;padding-top:24px;border-top:1px dashed rgba(14,14,14,0.18)}
+  .bar-block h6{font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);margin:0 0 16px}
+  .bar{margin-bottom:14px}
+  .bar-meta{display:flex;justify-content:space-between;font-family:var(--sans);font-size:12px;margin-bottom:5px}
+  .bar-meta .label{font-weight:500}
+  .bar-meta .val{color:var(--muted);font-variant-numeric:tabular-nums}
+  .bar-bar{height:8px;background:rgba(14,14,14,0.08);position:relative;overflow:hidden}
+  .bar-fill{height:100%;background:var(--ink);position:absolute;left:0;top:0;transition:width 1s ease}
+  .bar-fill.accent{background:var(--accent)}
+  .bar-note{font-family:var(--sans);font-size:11px;color:var(--muted);font-style:italic;margin-top:14px;line-height:1.4}
+
+  /* Recognition wall */
+  .recognition{background:var(--ink);color:var(--paper);padding:96px 32px}
+  .recognition .inner{max-width:1280px;margin:0 auto}
+  .recognition .section-head{border-bottom:1px solid var(--paper)}
+  .recognition .section-head h2{color:var(--paper)}
+  .recognition .section-head h2 em{color:var(--accent)}
+  .recognition .section-head .num,.recognition .section-head .desc{color:rgba(250,250,247,0.6)}
+  .award-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1px;background:rgba(250,250,247,0.15);border:1px solid rgba(250,250,247,0.15)}
+  .award{background:var(--ink);padding:32px}
+  .award .yr{font-family:var(--sans);font-size:11px;letter-spacing:0.2em;color:var(--accent);font-weight:600;text-transform:uppercase}
+  .award .nm{font-family:var(--serif);font-size:28px;font-weight:400;letter-spacing:-0.01em;margin:8px 0;line-height:1.15}
+  .award .ds{font-family:var(--sans);font-size:13px;color:rgba(250,250,247,0.65);line-height:1.5}
+
+  /* Approach / how I think */
+  .approach{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--ink);border:1px solid var(--ink)}
+  .approach-card{background:var(--paper);padding:36px;min-height:240px;display:flex;flex-direction:column}
+  .approach-card .num{font-family:var(--serif);font-style:italic;font-size:32px;color:var(--accent);font-weight:300}
+  .approach-card h4{font-family:var(--serif);font-size:24px;font-weight:400;letter-spacing:-0.01em;margin:12px 0;line-height:1.15}
+  .approach-card p{font-family:var(--sans);font-size:14px;line-height:1.55;color:var(--ink);margin:0}
+
+  /* Contact */
+  .contact{padding:120px 32px;text-align:center;background:var(--paper-2);border-top:1px solid rgba(14,14,14,0.1)}
+  .contact .inner{max-width:760px;margin:0 auto}
+  .contact h2{font-family:var(--serif);font-weight:400;font-size:clamp(40px,6vw,72px);letter-spacing:-0.02em;margin:0 0 24px;line-height:1.05}
+  .contact h2 em{color:var(--accent);font-style:italic}
+  .contact p{font-family:var(--serif);font-size:20px;line-height:1.5;color:var(--ink);margin:0 0 40px}
+  .cta{display:inline-flex;align-items:center;gap:12px;background:var(--ink);color:var(--paper);padding:18px 32px;font-family:var(--sans);font-size:14px;font-weight:600;letter-spacing:0.04em;border-radius:0;transition:background 0.2s}
+  .cta:hover{background:var(--accent)}
+  .cta .arrow{display:inline-block;transition:transform 0.2s}
+  .cta:hover .arrow{transform:translateX(4px)}
+
+  footer{padding:32px;border-top:1px solid rgba(14,14,14,0.1);font-family:var(--sans);font-size:12px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+  footer a:hover{color:var(--accent)}
+
+  /* Responsive */
+  @media (max-width:900px){
+    .hero{grid-template-columns:1fr;gap:32px}
+    .pov{grid-template-columns:1fr;gap:32px}
+    .pov-cards{grid-template-columns:1fr 1fr}
+    .case-head{grid-template-columns:1fr;gap:16px}
+    .case-num{font-size:48px}
+    .case-meta{text-align:left;border-left:none;border-top:1px solid rgba(14,14,14,0.15);padding:16px 0 0}
+    .case-body{grid-template-columns:1fr;gap:32px}
+    .approach{grid-template-columns:1fr}
+    .nav ul{display:none}
+  }
+  @media (max-width:520px){
+    .pov-cards{grid-template-columns:1fr}
+    section,.case{padding:64px 20px}
+    .hero{padding:60px 20px 40px}
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="mark"><span class="dot"></span>CHRIS McPHERSON</div>
+  <ul>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#approach">Approach</a></li>
+    <li><a href="#recognition">Recognition</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<header class="hero">
+  <div class="hero-text">
+    <div class="eyebrow">Senior Marketing Leader · Available 2026</div>
+    <h1 class="lede">Marketing that earns <em>attention</em> — and turns it into growth.</h1>
+    <p class="hero-sub">Thirteen years building marketing programs at brands that set the cultural pace — The New York Times and Netflix. I lead full-funnel campaigns across social, creator, brand, content, and live experiences. Awarded for the work. Hired for the results.</p>
+    <div class="hero-meta">
+      <div><strong>100M+</strong>Views generated across owned + creator</div>
+      <div><strong>+300%</strong>Audience growth on flagship franchise</div>
+      <div><strong>1 Webby · 5 Tellys</strong>Industry recognition</div>
+      <div><strong>$M+ Budgets</strong>Multi-agency direction</div>
+    </div>
+  </div>
+  <div class="portrait-wrap">
+    <div class="portrait">
+      <div class="ph-frame"><div class="glyph">C</div>Chris McPherson<br><span style="opacity:0.6;margin-top:8px;display:block">Headshot — drop your photo as<br>headshot.jpg in the project folder</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="strip">
+  <div class="strip-inner">
+    <span>The New York Times</span><span class="pip"></span>
+    <span>Netflix</span><span class="pip"></span>
+    <span>DealBook</span><span class="pip"></span>
+    <span>NYT Cooking</span><span class="pip"></span>
+    <span>Skip Intro</span><span class="pip"></span>
+    <span>Selling Sunset</span><span class="pip"></span>
+    <span>Netflix Queue</span><span class="pip"></span>
+    <span>The Crown</span><span class="pip"></span>
+    <span>Ripley</span><span class="pip"></span>
+    <span>The New York Times</span><span class="pip"></span>
+    <span>Netflix</span><span class="pip"></span>
+    <span>DealBook</span><span class="pip"></span>
+    <span>NYT Cooking</span><span class="pip"></span>
+    <span>Skip Intro</span><span class="pip"></span>
+    <span>Selling Sunset</span><span class="pip"></span>
+    <span>Netflix Queue</span><span class="pip"></span>
+  </div>
+</div>
+
+<!-- POV / Positioning -->
+<section id="approach">
+  <div class="section-head">
+    <div>
+      <div class="num">01 — Point of View</div>
+      <h2>Why I exist on a <em>marketing team</em>.</h2>
+    </div>
+    <div class="desc">A few principles I've earned the hard way — leading marketing at organizations where the brand is the asset and growth has to compound over years, not quarters.</div>
+  </div>
+  <div class="pov">
+    <div>
+      <h3>Senior marketing isn't a single discipline. It's the ability to make every discipline pull in the same direction.</h3>
+      <p>I lead programs that combine <em>brand, social, creator, content, and live experience</em> — orchestrated as one campaign, not a stack of channels. The work I'm proudest of is the work that did all of those at once, on time, on brand, and on metric.</p>
+      <p class="pull">Big brands need leaders who can hold the strategy and ship the execution. That's the job I sign up for.</p>
+    </div>
+    <div class="pov-cards">
+      <div class="pov-card">
+        <div class="l">Strategy</div>
+        <div class="k">Full-funnel</div>
+        <div class="d">Brand, organic social, paid, creator, and live coverage — orchestrated as one program with one measurement frame.</div>
+      </div>
+      <div class="pov-card">
+        <div class="l">Creator</div>
+        <div class="k">Beyond reach</div>
+        <div class="d">Built Netflix's framework matching creators to fandoms — costume design, art history, #CarTok — not just follower counts.</div>
+      </div>
+      <div class="pov-card">
+        <div class="l">Growth</div>
+        <div class="k">Compounding</div>
+        <div class="d">+300% audience growth, +5% cross-platform lift, 6M+ long-tail YouTube views — I build engines that keep earning after launch.</div>
+      </div>
+      <div class="pov-card">
+        <div class="l">Operating</div>
+        <div class="k">$M+ budgets</div>
+        <div class="d">Directing two agencies and cross-functional teams — design, video, photo, paid, editorial, talent — to ship on time, at quality.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Selected work header -->
+<section id="work" style="padding-bottom:0">
+  <div class="section-head">
+    <div>
+      <div class="num">02 — Selected Work</div>
+      <h2>Seven campaigns. Seven platforms. <em>One operating system.</em></h2>
+    </div>
+    <div class="desc">Selected case studies showing range across format, channel, and pressure. Each tells a marketing story: brief, plan, execution, results.</div>
+  </div>
+</section>
+
+<!-- CASE 1: DealBook -->
+<article class="case">
+  <div class="case-head">
+    <div class="case-num">01</div>
+    <h3 class="case-title">DealBook 2019 — End-to-end marketing for The New York Times' <em style="color:var(--accent);font-style:italic">flagship event</em>.</h3>
+    <div class="case-meta">
+      <strong>The New York Times</strong><br>
+      Conference · Live Event<br>
+      Pre · Live · Post-Event<br>
+      Twitter · IG · YouTube
+    </div>
+  </div>
+  <div class="case-body">
+    <div class="narrative">
+      <h4>The Brief</h4>
+      <p>Lead full-lifecycle marketing for The New York Times' 8th Annual DealBook conference — Bill Gates, Hillary Clinton, Kim Kardashian, Reed Hastings, Brian Chesky among 49 speakers. Drive ticket sales pre-event, dominate the news cycle live, and build a long-tail content engine that extended 8 hours into months of distribution.</p>
+      <h4>What I Did</h4>
+      <ul>
+        <li>Set creative direction with design across three campaign phases — pre, live, post — with platform-specific templates and a unified visual identity</li>
+        <li>Activated 49 speakers' owned channels for organic amplification, leveraging 465M+ combined follower reach</li>
+        <li>Ran paid acquisition targeting C-suite buyers; managed retargeting and conversion-optimized creative</li>
+        <li>Directed live coverage across Twitter (real-time), Instagram (quote graphics + Stories), and on-site photography</li>
+        <li>Built the post-event engine — long-form YouTube cuts that still drive traffic years later</li>
+      </ul>
+      <div class="case-visual">
+        <img src="img/case/dealbook.png" alt="DealBook event identity — 49 speakers, 11 sponsors, 500+ attendees, key themes including streaming wars, influencer economy, 2020 election" />
+        <div class="caption">DealBook 2019 — 49 speakers, 11 sponsors, 500+ attendees. Visual identity carried across pre-event, live, and post-event phases.</div>
+      </div>
+    </div>
+    <aside class="case-data">
+      <h5>Outcomes</h5>
+      <div class="stat-row"><div class="k"><em>20M</em></div><div class="l">Total impressions across channels</div></div>
+      <div class="stat-row"><div class="k"><em>6M</em></div><div class="l">Video views — YouTube + social clips</div></div>
+      <div class="stat-row"><div class="k"><em>+5%</em></div><div class="l">Audience growth, cross-platform</div></div>
+      <div class="bar-block">
+        <h6>Viewer retention vs. category</h6>
+        <div class="bar">
+          <div class="bar-meta"><span class="label">DealBook YouTube</span><span class="val">~33%</span></div>
+          <div class="bar-bar"><div class="bar-fill accent" style="width:75%"></div></div>
+        </div>
+        <div class="bar">
+          <div class="bar-meta"><span class="label">Long-form benchmark (15–30min)</span><span class="val">30–45%</span></div>
+          <div class="bar-bar"><div class="bar-fill" style="width:90%;opacity:0.4"></div></div>
+        </div>
+        <div class="bar">
+          <div class="bar-meta"><span class="label">YouTube avg. all videos</span><span class="val">23.7%</span></div>
+          <div class="bar-bar"><div class="bar-fill" style="width:53%;opacity:0.4"></div></div>
+        </div>
+        <div class="bar-note">+10pp retention lift came from concise editing and platform-specific cuts. Several DealBook sessions remain top-performing on the channel today.</div>
+      </div>
+    </aside>
+  </div>
+</article>
+
+<!-- CASE 2: Food Festival -->
+<article class="case">
+  <div class="case-head">
+    <div class="case-num">02</div>
+    <h3 class="case-title">The New York Times Food Festival — Trending in NYC by <em>amplifying chefs as creators</em>.</h3>
+    <div class="case-meta">
+      <strong>The New York Times</strong><br>
+      NYT Cooking · Live Event<br>
+      Bryant Park, NYC<br>
+      Twitter · Instagram
+    </div>
+  </div>
+  <div class="case-body">
+    <div class="narrative">
+      <h4>The Brief</h4>
+      <p>Drive social-first awareness for The New York Times Food Festival, turning a real-world tasting event into a multi-day digital moment.</p>
+      <h4>What I Did</h4>
+      <ul>
+        <li>Coordinated talent activation with chefs Andrew Zimmern, Thomas Keller, Massimo Bottura — leveraging 1.2M+ Twitter, 486K+ Instagram combined</li>
+        <li>Seeded NYC food creators @new_fork_city, @brunchboys, @foodbabyny, @cakesbyheber, @mikejchau, @tooomuchfoood for authentic UGC</li>
+        <li>Directed live photography and quote graphic design for real-time coverage</li>
+        <li>Trended #NYTFoodFestival in NYC over the festival weekend</li>
+      </ul>
+      <div class="case-visual">
+        <img src="img/case/food_festival.png" alt="The New York Times Food Festival social recap — 5.3MM impressions, top influencers and engaged speakers" />
+        <div class="caption">Live social recap — top engaged speakers including @andrewzimmern, @chefthomaskeller, and creators driving #NYTFoodFestival to trending in NYC.</div>
+      </div>
+    </div>
+    <aside class="case-data">
+      <h5>Outcomes</h5>
+      <div class="stat-row"><div class="k"><em>5.3M</em></div><div class="l">Combined impressions, Twitter + Instagram</div></div>
+      <div class="stat-row"><div class="k"><em>#1</em></div><div class="l">Trending in NYC during festival weekend</div></div>
+      <div class="stat-row"><div class="k"><em>2M+</em></div><div class="l">Combined creator audience activated</div></div>
+      <div class="bar-block">
+        <h6>Why creator-led amplification works</h6>
+        <div class="bar">
+          <div class="bar-meta"><span class="label">Food &amp; drink TikTok engagement</span><span class="val">6–8%</span></div>
+          <div class="bar-bar"><div class="bar-fill accent" style="width:80%"></div></div>
+        </div>
+        <div class="bar">
+          <div class="bar-meta"><span class="label">Promotional brand content</span><span class="val">~3%</span></div>
+          <div class="bar-bar"><div class="bar-fill" style="width:30%;opacity:0.4"></div></div>
+        </div>
+        <div class="bar-note">Promotional brand content underperforms creator content by ~40%. The Festival strategy bypassed that ceiling by activating creators directly.</div>
+      </div>
+    </aside>
+  </div>
+</article>
+
+<!-- CASE 3: NYT IG Live -->
+<article class="case">
+  <div class="case-head">
+    <div class="case-num">03</div>
+    <h3 class="case-title">Niecy Nash on Instagram Live — The New York Times' <em>first-ever Instagram Live</em>.</h3>
+    <div class="case-meta">
+      <strong>The New York Times</strong><br>
+      Cultural · Pride + Juneteenth<br>
+      Pandemic-era launch<br>
+      Instagram Live
+    </div>
+  </div>
+  <div class="case-body">
+    <div class="narrative">
+      <h4>The Brief</h4>
+      <p>During COVID lockdown, build a new digital pathway for The New York Times to host cultural conversations — and prove a major media brand could play in real-time, native social formats without sacrificing standards.</p>
+      <h4>What I Did</h4>
+      <ul>
+        <li>Planned and executed The New York Times' first-ever Instagram Live — end-to-end</li>
+        <li>Built a discussion framework with Niecy Nash centered on celebration and resilience — strategically dated to bridge Pride Month + Juneteenth</li>
+        <li>Designed cross-channel promo to drive awareness leading to the live</li>
+        <li>Managed technical production for a seamless live broadcast at premium quality</li>
+      </ul>
+      <div class="case-visual">
+        <img src="img/case/niecy_nash.png" alt="Joy + Pride: An Instagram Live conversation between Veronica Chambers (The New York Times) and Niecy Nash" />
+        <div class="caption">"Joy + Pride" — bridging Pride Month and Juneteenth in a single conversation between Niecy Nash and The New York Times' Veronica Chambers.</div>
+      </div>
+    </div>
+    <aside class="case-data">
+      <h5>Why It Mattered</h5>
+      <div class="stat-row"><div class="k"><em>1st</em></div><div class="l">Instagram Live in The New York Times' history</div></div>
+      <div class="stat-row"><div class="k"><em>2 cultural moments</em></div><div class="l">Pride + Juneteenth bridged in one event</div></div>
+      <div class="stat-row"><div class="k"><em>New playbook</em></div><div class="l">Set the format precedent for live social</div></div>
+      <div class="bar-note" style="margin-top:24px">"Firsts" matter because they de-risk the next ten activations. After this, Instagram Live moved from experimental to part of the operating playbook.</div>
+    </aside>
+  </div>
+</article>
+
+<!-- CASE 4: Skip Intro -->
+<article class="case">
+  <div class="case-head">
+    <div class="case-num">04</div>
+    <h3 class="case-title">Skip Intro with Krista Smith — A Netflix franchise that hit <em>100M+ views</em>.</h3>
+    <div class="case-meta">
+      <strong>Netflix</strong><br>
+      Multi-platform Franchise<br>
+      Cameron Diaz · Kerry Washington<br>
+      Anna Kendrick · Gabrielle Union
+    </div>
+  </div>
+  <div class="case-body">
+    <div class="narrative">
+      <h4>The Brief</h4>
+      <p>Take Netflix's flagship podcast and turn it into a social-native franchise that builds audience across platforms — not just clip-and-distribute, but a serialized social brand.</p>
+      <h4>What I Did</h4>
+      <ul>
+        <li>Architected full social strategy across all major platforms — short-form clips, trailer cuts, behind-the-scenes</li>
+        <li>Led franchise content development with two agency teams (design, video, copy)</li>
+        <li>Designed clip selection for platform behavior — Instagram vs. TikTok vs. YouTube vs. LinkedIn</li>
+        <li>Treated each guest moment as a serialized arc, not a one-off post</li>
+      </ul>
+      <div class="case-visual">
+        <img src="img/case/skip_intro.png" alt="Skip Intro with Krista Smith — Netflix podcast featuring Cameron Diaz, Kerry Washington, Anna Kendrick, Gabrielle Union, Tyler Perry and more" style="background:#000;padding:8px" />
+        <div class="caption">Skip Intro with Krista Smith — featured talent including Cameron Diaz, Kerry Washington, Anna Kendrick, Gabrielle Union and more.</div>
+      </div>
+    </div>
+    <aside class="case-data">
+      <h5>Outcomes</h5>
+      <div class="stat-row"><div class="k"><em>100M+</em></div><div class="l">Views across social distribution</div></div>
+      <div class="stat-row"><div class="k"><em>+300%</em></div><div class="l">Audience growth across platforms</div></div>
+      <div class="stat-row"><div class="k"><em>2 agencies</em></div><div class="l">Directed end-to-end production</div></div>
+      <div class="bar-block">
+        <h6>Engagement vs. industry benchmarks</h6>
+        <div class="bar">
+          <div class="bar-meta"><span class="label">Skip Intro (TikTok &amp; IG)</span><span class="val">Top quartile</span></div>
+          <div class="bar-bar"><div class="bar-fill accent" style="width:88%"></div></div>
+        </div>
+        <div class="bar">
+          <div class="bar-meta"><span class="label">Media &amp; Entertainment TikTok avg.</span><span class="val">~3.7%</span></div>
+          <div class="bar-bar"><div class="bar-fill" style="width:62%;opacity:0.4"></div></div>
+        </div>
+        <div class="bar">
+          <div class="bar-meta"><span class="label">Instagram all-industry median</span><span class="val">0.43%</span></div>
+          <div class="bar-bar"><div class="bar-fill" style="width:12%;opacity:0.4"></div></div>
+        </div>
+      </div>
+    </aside>
+  </div>
+</article>
+
+<!-- CASE 5: Selling FYSEE -->
+<article class="case">
+  <div class="case-head">
+    <div class="case-num">05</div>
+    <h3 class="case-title">Selling FYSEE — A <em>Telly-winning</em> turn on a Selling Sunset trope.</h3>
+    <div class="case-meta">
+      <strong>Netflix</strong><br>
+      Awards Tentpole · FYSEE<br>
+      Selling Sunset Cast<br>
+      Instagram · TikTok
+    </div>
+  </div>
+  <div class="case-body">
+    <div class="narrative">
+      <h4>The Brief</h4>
+      <p>Produce social content for FYSEE — Netflix's awards activation space — that broke through the noise of every other studio's "for your consideration" push.</p>
+      <h4>What I Did</h4>
+      <ul>
+        <li>Reframed the FYSEE space as luxury "listings," with the Selling Sunset cast as guides — turning a venue tour into a viral entertainment format</li>
+        <li>Directed cast on-camera to use authentic real-estate language, dramatic camera angles, and signature show music</li>
+        <li>Aligned shoot schedule with events and publicity teams for full talent coverage</li>
+        <li>Optimized launch by platform — Reels-first cuts that hit on TikTok and Shorts</li>
+      </ul>
+      <div class="case-visual">
+        <img src="img/case/selling_fysee_reel.png" alt="Selling FYSEE Season 2 — Netflix Reel featuring Selling Sunset cast" style="max-width:340px;margin:0 auto;background:#000" />
+        <div class="caption">Selling FYSEE Season 2 — the cast as on-camera guides through Netflix's awards activation space.</div>
+      </div>
+    </div>
+    <aside class="case-data">
+      <h5>Outcomes</h5>
+      <div class="stat-row"><div class="k"><em>Telly Award</em></div><div class="l">Excellence in Social Video, Entertainment</div></div>
+      <div class="stat-row"><div class="k"><em>2 Reels</em></div><div class="l">Series became reference content for Netflix social</div></div>
+      <div class="stat-row"><div class="k"><em>0 → viral</em></div><div class="l">From production deck to award in one cycle</div></div>
+      <div class="bar-note" style="margin-top:24px">The unlock: instead of competing with creators, partner with talent who already <em>are</em> creators. The Selling Sunset cast came pre-loaded with audience expectation — we just gave them a stage.</div>
+    </aside>
+  </div>
+</article>
+
+<!-- CASE 6: Netflix Creator Strategy -->
+<article class="case">
+  <div class="case-head">
+    <div class="case-num">06</div>
+    <h3 class="case-title">@Netflix Creator Strategy — A framework for matching <em>creators to fandoms</em>.</h3>
+    <div class="case-meta">
+      <strong>Netflix</strong><br>
+      Creator/Influencer Program<br>
+      The Crown · Ripley · Queen Charlotte<br>
+      Multi-platform
+    </div>
+  </div>
+  <div class="case-body">
+    <div class="narrative">
+      <h4>The Brief</h4>
+      <p>Build the framework for how Netflix uses creators as cultural amplifiers — for everyday title launches and prestige Emmy/Oscar pushes alike. Not just "find big accounts," but a sourcing and matching system tied to each title's cultural lane.</p>
+      <h4>What I Did</h4>
+      <ul>
+        <li>Developed a six-pillar strategy: humanize talent · serialize content · blend hi-fi with lo-fi · play into pop culture · niche knowledge · pop culture relevance</li>
+        <li>Mapped target creator verticals — Art-History TikTok for <em>Ripley</em>, Costume Design for <em>Queen Charlotte</em>, #CarTok for vintage Italian autos</li>
+        <li>Built the operational roadmap: discovery → briefing → launch → scale recurring partnerships</li>
+        <li>Identified roster of recurring creator partners across awards voters, film/TV buffs, and general audiences</li>
+      </ul>
+      <div class="case-visual">
+        <img src="img/case/netflix_creator.png" alt="Netflix Creator Strategy — The Crown: Passing the Crown campaign approach" style="background:#000" />
+        <div class="caption">"Passing the Crown" — a strategy doc applying the framework to The Crown: legacy comparisons, side-by-side performances, and visual evolutions.</div>
+      </div>
+    </div>
+    <aside class="case-data">
+      <h5>Why This Framework Wins</h5>
+      <div class="stat-row"><div class="k"><em>$5–7</em></div><div class="l">Industry ROI per $1 on creator marketing (2025)</div></div>
+      <div class="stat-row"><div class="k"><em>41%</em></div><div class="l">Of brands say creator content beats studio creative</div></div>
+      <div class="stat-row"><div class="k"><em>$32B</em></div><div class="l">Global creator marketing spend, 2025</div></div>
+      <div class="bar-block">
+        <h6>Why fandom-first matching outperforms reach-first</h6>
+        <div class="bar">
+          <div class="bar-meta"><span class="label">Niche/micro-creator engagement</span><span class="val">~7.5%</span></div>
+          <div class="bar-bar"><div class="bar-fill accent" style="width:90%"></div></div>
+        </div>
+        <div class="bar">
+          <div class="bar-meta"><span class="label">10M+ follower creator engagement</span><span class="val">~2.9%</span></div>
+          <div class="bar-bar"><div class="bar-fill" style="width:38%;opacity:0.4"></div></div>
+        </div>
+        <div class="bar-note">Smaller, fandom-aligned creators outperform mega-creators in engagement by 2.5x — which is why this framework starts with the title's cultural lane, not follower count.</div>
+      </div>
+    </aside>
+  </div>
+</article>
+
+<!-- CASE 7: Queue x TikTok -->
+<article class="case">
+  <div class="case-head">
+    <div class="case-num">07</div>
+    <h3 class="case-title">@NetflixQueue on TikTok — Launching a <em>print-led brand</em> on a Gen-Z platform.</h3>
+    <div class="case-meta">
+      <strong>Netflix Queue</strong><br>
+      New Channel · Q2 2023<br>
+      Awards · Talent Relations<br>
+      TikTok
+    </div>
+  </div>
+  <div class="case-body">
+    <div class="narrative">
+      <h4>The Brief</h4>
+      <p>Queue is Netflix's quarterly print journal, monthly newsletter, and weekly digital. Make the case for — and build the playbook to launch — its first TikTok presence, timed to FYSEE.</p>
+      <h4>What I Did</h4>
+      <ul>
+        <li>Built the strategic case: TikTok's 1.1B MAUs, the #Oscars hashtag's 1.3B views, the platform's outsized awards conversation</li>
+        <li>Mapped the competitive landscape — A24, Sony Pictures, Vanity Fair, Variety, Vogue, British GQ, the Academy Awards</li>
+        <li>Defined content pillars: cover shoots, on-set BTS, VFX reels, festival coverage, podcast clips, glam, editorial deep dives, creator partnerships</li>
+        <li>Onboarded a second agency (PRZM) for creator-led content alongside existing production partner</li>
+        <li>Set measurement framework via Dash Hudson with Sprinklr migration roadmap</li>
+        <li>Phased launch plan: pre-launch Q1, launch Q2 with FYSEE, Q3 monthly check-ins, Q4 comprehensive eval</li>
+      </ul>
+      <div class="case-visual">
+        <img src="img/case/queue_tiktok.png" alt="Queue x TikTok — the story behind the story on TikTok" style="background:#000" />
+        <div class="caption">Queue x TikTok — "the story behind the story." A new channel positioning Queue's editorial DNA for TikTok-native discovery.</div>
+      </div>
+    </div>
+    <aside class="case-data">
+      <h5>Why This Strategy Lands</h5>
+      <div class="stat-row"><div class="k"><em>1.1B</em></div><div class="l">TikTok monthly active users</div></div>
+      <div class="stat-row"><div class="k"><em>1.3B</em></div><div class="l">Views on #Oscars hashtag (2022)</div></div>
+      <div class="stat-row"><div class="k"><em>4.2%</em></div><div class="l">TikTok engagement rate by views (2025)</div></div>
+      <div class="bar-block">
+        <h6>Platform engagement comparison</h6>
+        <div class="bar">
+          <div class="bar-meta"><span class="label">TikTok</span><span class="val">~3.7–4.2%</span></div>
+          <div class="bar-bar"><div class="bar-fill accent" style="width:84%"></div></div>
+        </div>
+        <div class="bar">
+          <div class="bar-meta"><span class="label">Instagram</span><span class="val">~0.48%</span></div>
+          <div class="bar-bar"><div class="bar-fill" style="width:14%;opacity:0.4"></div></div>
+        </div>
+        <div class="bar">
+          <div class="bar-meta"><span class="label">Facebook</span><span class="val">~0.15%</span></div>
+          <div class="bar-bar"><div class="bar-fill" style="width:6%;opacity:0.4"></div></div>
+        </div>
+        <div class="bar-note">Sources: Dash Social, Social Insider, Rival IQ, Sprout Social (2025). TikTok delivers ~8x the engagement of Instagram and ~25x Facebook for media brands.</div>
+      </div>
+    </aside>
+  </div>
+</article>
+
+<!-- Recognition wall -->
+<section class="recognition" id="recognition">
+  <div class="inner">
+    <div class="section-head">
+      <div>
+        <div class="num">03 — Recognition</div>
+        <h2>Awarded for the work, <em>hired for the results</em>.</h2>
+      </div>
+      <div class="desc">Industry recognition across social video, entertainment, and innovation — for marketing the audience can feel.</div>
+    </div>
+    <div class="award-grid">
+      <div class="award">
+        <div class="yr">2023</div>
+        <div class="nm">Webby Award</div>
+        <div class="ds">Social — Television &amp; Film. Recognition for innovation in social-native marketing.</div>
+      </div>
+      <div class="award">
+        <div class="yr">2024–2025</div>
+        <div class="nm">5× Telly Awards</div>
+        <div class="ds">Social Video — Media &amp; Entertainment. Multi-year recognition for category-defining marketing campaigns.</div>
+      </div>
+      <div class="award">
+        <div class="yr">Industry-wide</div>
+        <div class="nm">Tentpole Track Record</div>
+        <div class="ds">From DealBook to FYSEE to Skip Intro — the work consistently earns the right kind of attention.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Approach methodology -->
+<section>
+  <div class="section-head">
+    <div>
+      <div class="num">04 — Operating System</div>
+      <h2>How I think about <em>shipping the work</em>.</h2>
+    </div>
+    <div class="desc">A repeatable methodology that's worked across The New York Times, Netflix, and 13 years of marketing campaigns.</div>
+  </div>
+  <div class="approach">
+    <div class="approach-card">
+      <div class="num">i.</div>
+      <h4>Lead with the audience truth.</h4>
+      <p>Niecy Nash on Instagram Live worked because we anchored the conversation in <em>celebration</em>, not trauma — the audience truth Pride and Juneteenth share. Every framework I build starts with what the audience already feels, then adds the brand.</p>
+    </div>
+    <div class="approach-card">
+      <div class="num">ii.</div>
+      <h4>Translate brand into platform.</h4>
+      <p>The New York Times' standards on TikTok. Netflix prestige on a Selling Sunset trope. Successful marketing lives at the intersection of brand ambition and native platform behavior — neither alone wins; the combination is the moat.</p>
+    </div>
+    <div class="approach-card">
+      <div class="num">iii.</div>
+      <h4>Measure beyond the impression.</h4>
+      <p>Reach is table stakes. I measure for retention, share-of-conversation, audience growth, and long-tail watch — the metrics that actually compound brand equity. DealBook's YouTube clips drive views years later because they were edited for retention, not virality.</p>
+    </div>
+    <div class="approach-card">
+      <div class="num">iv.</div>
+      <h4>Activate talent &amp; creators as partners.</h4>
+      <p>49 DealBook speakers' channels. Selling Sunset cast as on-camera guides. NYC food creators trending #NYTFoodFestival. The pattern: cast people who already have the audience you want, then design content around <em>their</em> instincts, not yours.</p>
+    </div>
+    <div class="approach-card">
+      <div class="num">v.</div>
+      <h4>Build the long tail at the start.</h4>
+      <p>The DealBook YouTube engine wasn't built post-event — it was scoped on day one. Every campaign I lead has a Phase 3 distribution plan from kickoff: how do we keep this earning impressions in month six, twelve, eighteen?</p>
+    </div>
+    <div class="approach-card">
+      <div class="num">vi.</div>
+      <h4>Direct the room.</h4>
+      <p>Multi-million budgets, two agencies, design + video + photo + paid + editorial + talent — the senior marketing job is making the room move in one direction. I run that room.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+  <div class="inner">
+    <h2>Looking for a senior marketer who can <em>do both</em>?</h2>
+    <p>I'm exploring senior marketing roles at organizations where the brand is the asset and growth has to compound. Streaming, premium media, luxury, premium consumer, technology.</p>
+    <a href="mailto:christophersteve.mcpherson@gmail.com" class="cta">christophersteve.mcpherson@gmail.com <span class="arrow">→</span></a>
+  </div>
+</section>
+
+<footer>
+  <div>© Chris McPherson · Senior Marketing Leader</div>
+  <div>The New York Times · Netflix · Webby · Telly</div>
+</footer>
+
+<script>
+  // Animate bars on scroll into view
+  const bars = document.querySelectorAll('.bar-fill');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const target = entry.target;
+        const w = target.style.width;
+        target.style.width = '0%';
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => {
+            target.style.width = w;
+          });
+        });
+        observer.unobserve(target);
+      }
+    });
+  }, { threshold: 0.3 });
+  bars.forEach(b => observer.observe(b));
+
+  // Auto-load headshot if present
+  (async () => {
+    const candidates = ['img/headshot.jpg','img/headshot.png','img/headshot.jpeg','img/headshot.webp'];
+    for (const c of candidates) {
+      try {
+        const r = await fetch(c, { method: 'HEAD' });
+        if (r.ok) {
+          const wrap = document.querySelector('.portrait');
+          wrap.innerHTML = '<img src="'+c+'" alt="Chris McPherson" />';
+          break;
+        }
+      } catch(e){}
+    }
+  })();
+</script>
+
+</body>
+</html>
